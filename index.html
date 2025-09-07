@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bouquet Insta-Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>💐 Fresh & Unique Bouquets</h1>
+    <p>Scroll • Tap • Shop your happiness</p>
+    <button onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+      Explore Now
+    </button>
+  </section>
+
+  <!-- Category Menu -->
+  <nav class="categories">
+    <a href="#">🌹 Roses</a>
+    <a href="#">🌻 Sunflowers</a>
+    <a href="#">🌷 Tulips</a>
+    <a href="#">🌼 Daisies</a>
+  </nav>
+
+  <!-- Gallery -->
+  <main id="gallery" class="gallery">
+    <!-- 8 Bouquet Cards -->
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg','Rose Bliss','₹1499')">
+      <img src="https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg" alt="Rose Bliss">
+      <div class="info"><span>Rose Bliss</span><span class="price">₹1499</span></div>
+      <div class="like">❤️</div>
+    </div>
+
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931162/pexels-photo-931162.jpeg','Sunshine Glow','₹1299')">
+      <img src="https://images.pexels.com/photos/931162/pexels-photo-931162.jpeg" alt="Sunshine Glow">
+      <div class="info"><span>Sunshine Glow</span><span class="price">₹1299</span></div>
+      <div class="like">❤️</div>
+    </div>
+
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931194/pexels-photo-931194.jpeg','Pink Dream','₹999')">
+      <img src="https://images.pexels.com/photos/931194/pexels-photo-931194.jpeg" alt="Pink Dream">
+      <div class="info"><span>Pink Dream</span><span class="price">₹999</span></div>
+      <div class="like">❤️</div>
+    </div>
+
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931168/pexels-photo-931168.jpeg','Golden Charm','₹1899')">
+      <img src="https://images.pexels.com/photos/931168/pexels-photo-931168.jpeg" alt="Golden Charm">
+      <div class="info"><span>Golden Charm</span><span class="price">₹1899</span></div>
+      <div class="like">❤️</div>
+    </div>
+
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931155/pexels-photo-931155.jpeg','Yellow Delight','₹1199')">
+      <img src="https://images.pexels.com/photos/931155/pexels-photo-931155.jpeg" alt="Yellow Delight">
+      <div class="info"><span>Yellow Delight</span><span class="price">₹1199</span></div>
+      <div class="like">❤️</div>
+    </div>
+
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931191/pexels-photo-931191.jpeg','White Elegance','₹1599')">
+      <img src="https://images.pexels.com/photos/931191/pexels-photo-931191.jpeg" alt="White Elegance">
+      <div class="info"><span>White Elegance</span><span class="price">₹1599</span></div>
+      <div class="like">❤️</div>
+    </div>
+
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931200/pexels-photo-931200.jpeg','Royal Mix','₹2099')">
+      <img src="https://images.pexels.com/photos/931200/pexels-photo-931200.jpeg" alt="Royal Mix">
+      <div class="info"><span>Royal Mix</span><span class="price">₹2099</span></div>
+      <div class="like">❤️</div>
+    </div>
+
+    <div class="card" onclick="openModal('https://images.pexels.com/photos/931205/pexels-photo-931205.jpeg','Lavender Touch','₹1399')">
+      <img src="https://images.pexels.com/photos/931205/pexels-photo-931205.jpeg" alt="Lavender Touch">
+      <div class="info"><span>Lavender Touch</span><span class="price">₹1399</span></div>
+      <div class="like">❤️</div>
+    </div>
+  </main>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>💬 Happy Customers</h2>
+    <p>“The bouquet was even more beautiful than the picture. Fast delivery!” – Anitha</p>
+    <p>“Perfect gift for my mom’s birthday. She loved it 💖” – Karthik</p>
+  </section>
+  <!-- About Section -->
+  <section class="about">
+    <h2>🌟 About Me</h2>
+    <img src="C:\Users\DELL\OneDrive\Pictures\Camera Roll\lathi.jpg" alt="My Photo" class="about-img">
+    <p>Hello! 👋 I'm <b>LATHIKA SRI </b>, the creator of this Bouquet Shop.  
+       I love designing unique flower arrangements 🌸 and bringing happiness to every occasion.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>📞 Contact: +91 98765 43210 | ✉️ hello@bouquetshop.com</p>
+    <p>Follow us: 🌐 Instagram | Facebook | Twitter</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modalImg" class="modal-content">
+    <div id="caption"></div>
+    <button class="cart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
